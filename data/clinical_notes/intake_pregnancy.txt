@@ -1,0 +1,33 @@
+OBSTETRIC OFFICE VISIT
+Date: 2024-03-20
+Provider: Dr. Lisa Nakamura, OB/GYN
+
+PATIENT: Aisha Patel, 30F
+MRN: MRN-2024-00506
+DOB: 1994-04-15
+Gestational Age: 28 weeks 3 days
+
+CHIEF COMPLAINT: Routine prenatal visit; elevated blood pressure noted at triage.
+
+PAST MEDICAL HISTORY:
+1. Hypothyroidism -- pre-existing
+2. Gestational diabetes -- diagnosed 24 weeks
+3. Gestational hypertension -- new finding
+
+CURRENT MEDICATIONS:
+1. Insulin lispro sliding scale with meals (subcutaneous)
+2. Levothyroxine 88mcg PO daily
+3. Prenatal vitamins PO daily
+4. Labetalol 200mg PO BID (new)
+
+ALLERGIES:
+- Latex: contact dermatitis (moderate)
+
+VITAL SIGNS: BP 148/92  HR 82  SpO2 98%  Weight 76kg
+
+LABS: Urinalysis protein 1+ (NEW)
+
+ASSESSMENT:
+1. Gestational hypertension with new-onset proteinuria -- concerning for preeclampsia
+2. Gestational diabetes -- suboptimally controlled
+3. Hypothyroidism in pregnancy -- stable

@@ -1,0 +1,36 @@
+SUBSTANCE USE DISORDER INTAKE EVALUATION
+Date: 2024-03-21
+Provider: Dr. James Whitfield, Addiction Medicine
+
+PATIENT: David Hernandez, 35M
+MRN: MRN-2024-00507
+DOB: 1988-07-19
+
+CHIEF COMPLAINT: Seeking treatment for opioid use disorder. Last use 48 hours ago.
+
+PAST MEDICAL HISTORY:
+1. Opioid use disorder -- diagnosed 2022, moderate severity
+2. Alcohol use disorder -- mild
+3. Major depressive disorder -- untreated
+4. Hepatitis C -- diagnosed 2022, untreated
+5. Chronic low back pain
+
+CURRENT MEDICATIONS: None currently taking.
+
+ALLERGIES:
+- Codeine: severe nausea and vomiting (moderate)
+
+SCREENING: COWS 14 (moderate withdrawal), PHQ-9 18 (moderately severe depression)
+
+VITAL SIGNS: BP 128/78  HR 76  SpO2 98%
+
+ASSESSMENT:
+1. Opioid use disorder -- good candidate for buprenorphine
+2. Alcohol use disorder -- mild
+3. Major depressive disorder
+4. Hepatitis C -- active infection
+
+PLAN:
+- Initiate buprenorphine-naloxone 8mg-2mg SL daily
+- Start sertraline 50mg PO daily
+- HCV treatment referral

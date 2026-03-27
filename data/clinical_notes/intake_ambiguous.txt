@@ -1,0 +1,127 @@
+WALK-IN CLINIC VISIT
+Date: 2024-03-22
+Location: Community Health Center
+Provider: Dr. Karen Liu, Family Medicine
+
+PATIENT: Name unclear from intake form (handwriting illegible, patient
+provided verbal name as possibly "R. Johnson" or "R. Johnston")
+MRN: Not assigned (new patient, registration incomplete)
+DOB: Patient states "around 1975" but is uncertain of exact date
+Sex: Male
+
+CHIEF COMPLAINT:
+"I don't feel right. Multiple things bothering me."
+
+HISTORY OF PRESENT ILLNESS:
+Approximately 49-year-old male presenting as walk-in with vague complaints.
+Patient is a poor historian and appears to have limited health literacy.
+
+He reports "chest tightness" that has been present "on and off for a while"
+(unable to specify duration -- possibly weeks to months). The tightness is
+sometimes related to exertion and sometimes occurs at rest. He also reports
+it may be related to stress. Possibly musculoskeletal in nature versus cardiac
+-- unclear etiology at this time. He has not seen a doctor in "several years."
+
+He mentions feeling "down" and having "no energy" for the past few months.
+When asked specifically about depression, he says "maybe, I don't know."
+He endorses poor sleep, decreased appetite, and difficulty concentrating but
+does not clearly meet criteria for a formal depressive episode based on this
+interview alone. Cannot exclude depression.
+
+He believes he has high blood pressure because "someone told me that once"
+but has no records and cannot recall when or where this was diagnosed. He
+thinks he was given a medication for it but "ran out a long time ago."
+
+He reports a family history of diabetes and says his fasting blood sugar was
+"borderline" at a health fair "a year or two ago" but was never formally
+diagnosed. Current diabetic status is uncertain.
+
+He mentions taking "some kind of blood pressure pill" (possibly lisinopril
+based on his description of "a small white pill") and "a statin or something
+like that" for cholesterol but cannot provide names, doses, or prescribing
+provider. He also takes an OTC pain medication (likely acetaminophen or
+ibuprofen) regularly for headaches and body aches.
+
+He recalls having a rash reaction to "some antibiotic" in the past but
+cannot recall the name of the medication.
+
+PAST MEDICAL HISTORY:
+Largely unknown. Patient cannot provide detailed history.
+- Hypertension -- likely, uncontrolled, unverified
+- Possible prediabetes or diabetes -- unconfirmed
+- Chronic headaches -- undiagnosed, self-treating
+- Possible depression -- unconfirmed
+
+CURRENT MEDICATIONS (per patient report -- unverified):
+1. "Blood pressure pill" -- possibly lisinopril, dose unknown, possibly daily
+2. "Cholesterol medication" -- possibly a statin, dose unknown, unknown frequency
+3. OTC pain medication -- name unknown, "a couple of pills" as needed for headaches
+
+ALLERGIES:
+- Unknown antibiotic: caused a rash. Patient cannot recall which medication.
+  Reaction was described as "red spots all over." Severity unclear.
+
+SOCIAL HISTORY:
+- Housing: Renting a room, stable for now
+- Employment: Part-time warehouse worker
+- Tobacco: "A few cigarettes a day" (unable to quantify further)
+- Alcohol: "Sometimes" (unable to quantify)
+- Drug use: Denies
+- Insurance: Uninsured, self-pay
+- Primary language: English, but health literacy appears limited
+
+VITAL SIGNS:
+BP: 152/94  HR: 88  RR: 16  SpO2: 97%  Temp: 98.6F  Weight: 205 lbs
+Height: 5'10"  BMI: 29.4
+
+PHYSICAL EXAM:
+General: Overweight male, appears stated age, mildly anxious
+HEENT: Normal
+Cardiac: Regular rate and rhythm, no murmur. No peripheral edema.
+Lungs: Clear
+Abdomen: Obese, non-tender
+Skin: No current rash
+Neuro: Grossly intact, appears somewhat inattentive
+
+ASSESSMENT:
+Challenging clinical encounter with significant uncertainty:
+
+1. Chest tightness -- unclear etiology. Differential includes:
+   - Musculoskeletal (most likely per patient description)
+   - Cardiac (cannot exclude given risk factors and lack of workup)
+   - Anxiety-related
+   - GERD
+   Will need further workup to differentiate.
+
+2. Possible depression -- patient describes some symptoms but is a poor
+   historian. PHQ-2 screen positive (3/6). Need formal PHQ-9 at follow-up.
+
+3. Hypertension -- BP elevated today (152/94). Likely uncontrolled but
+   unclear if there is a prior formal diagnosis. No documentation available.
+
+4. Possible prediabetes/diabetes -- family history, borderline glucose
+   reported, BMI 29.4. Need fasting labs to clarify.
+
+5. Medication reconciliation needed -- patient on unknown medications at
+   unknown doses. Cannot confirm what he is actually taking.
+
+6. Unknown drug allergy -- safety risk, need to identify the antibiotic
+   if possible.
+
+7. Tobacco use -- not yet quantified, cessation counseling needed.
+
+8. Uninsured -- will affect treatment options and follow-up compliance.
+
+PLAN:
+- ECG today to screen for cardiac issues given chest tightness
+- Labs: CBC, CMP, fasting glucose, A1C, lipid panel, TSH
+- Try to obtain old medical records (patient unsure of prior providers)
+- Start lisinopril 10mg daily for blood pressure (regardless of whether
+  he was on it before, BP needs treatment now)
+- Avoid prescribing antibiotics until allergy is clarified
+- PHQ-9 at next visit for formal depression screening
+- Smoking cessation counseling
+- Return in 2 weeks with lab results
+- Connect with social worker for insurance enrollment assistance
+- Medication list reconciliation at follow-up -- ask patient to bring
+  all bottles/pills from home

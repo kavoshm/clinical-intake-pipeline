@@ -1,0 +1,25 @@
+{
+  "resourceType": "StructureDefinition",
+  "id": "MedicationStatement",
+  "url": "http://hl7.org/fhir/StructureDefinition/MedicationStatement",
+  "name": "MedicationStatement",
+  "status": "active",
+  "description": "FHIR R4 MedicationStatement resource schema (simplified for pipeline validation)",
+  "fhirVersion": "4.0.1",
+  "kind": "resource",
+  "type": "MedicationStatement",
+  "required_fields": ["resourceType", "status", "subject", "medication[x]"],
+  "schema": {
+    "type": "object",
+    "properties": {
+      "resourceType": {"type": "string", "const": "MedicationStatement"},
+      "id": {"type": "string"},
+      "status": {"type": "string", "enum": ["active", "completed", "entered-in-error", "intended", "stopped", "on-hold", "unknown", "not-taken"]},
+      "medicationCodeableConcept": {"type": "object"},
+      "medicationReference": {"type": "object"},
+      "subject": {"type": "object", "required": ["reference"]},
+      "dosage": {"type": "array"}
+    },
+    "required": ["resourceType", "status", "subject"]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "resourceType": "Bundle",
+  "id": "bundle-depression-e5f6a7b8",
+  "type": "transaction",
+  "timestamp": "2024-03-18T14:30:00.000Z",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-kim-001",
+        "name": [{"use": "official", "family": "Kim", "given": ["Sarah"]}],
+        "gender": "female",
+        "birthDate": "1991-08-22"
+      },
+      "request": {"method": "POST", "url": "Patient"}
+    },
+    {
+      "fullUrl": "urn:uuid:2b3c4d5e-6f7a-8b9c-0d1e-2f3a4b5c6d7e",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-mdd-001",
+        "code": {"coding": [{"system": "http://hl7.org/fhir/sid/icd-10-cm", "code": "F33.1", "display": "Major depressive disorder, recurrent, moderate"}], "text": "Major depressive disorder, recurrent episode, moderate"},
+        "subject": {"reference": "urn:uuid:1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d"}
+      },
+      "request": {"method": "POST", "url": "Condition"}
+    },
+    {
+      "fullUrl": "urn:uuid:3c4d5e6f-7a8b-9c0d-1e2f-3a4b5c6d7e8f",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-gad-001",
+        "code": {"coding": [{"system": "http://hl7.org/fhir/sid/icd-10-cm", "code": "F41.1", "display": "Generalized anxiety disorder"}], "text": "Generalized anxiety disorder"},
+        "subject": {"reference": "urn:uuid:1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d"}
+      },
+      "request": {"method": "POST", "url": "Condition"}
+    },
+    {
+      "fullUrl": "urn:uuid:4d5e6f7a-8b9c-0d1e-2f3a-4b5c6d7e8f90",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-hypothyroid-001",
+        "code": {"coding": [{"system": "http://hl7.org/fhir/sid/icd-10-cm", "code": "E03.9", "display": "Hypothyroidism, unspecified"}], "text": "Hypothyroidism"},
+        "subject": {"reference": "urn:uuid:1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d"}
+      },
+      "request": {"method": "POST", "url": "Condition"}
+    },
+    {
+      "fullUrl": "urn:uuid:5e6f7a8b-9c0d-1e2f-3a4b-5c6d7e8f9001",
+      "resource": {"resourceType": "MedicationStatement", "id": "medstmt-sertraline-001", "status": "active", "medicationCodeableConcept": {"text": "sertraline"}, "subject": {"reference": "urn:uuid:1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d"}},
+      "request": {"method": "POST", "url": "MedicationStatement"}
+    },
+    {
+      "fullUrl": "urn:uuid:6f7a8b9c-0d1e-2f3a-4b5c-6d7e8f900112",
+      "resource": {"resourceType": "MedicationStatement", "id": "medstmt-trazodone-001", "status": "active", "medicationCodeableConcept": {"text": "trazodone"}, "subject": {"reference": "urn:uuid:1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d"}},
+      "request": {"method": "POST", "url": "MedicationStatement"}
+    },
+    {
+      "fullUrl": "urn:uuid:7a8b9c0d-1e2f-3a4b-5c6d-7e8f90011223",
+      "resource": {"resourceType": "MedicationStatement", "id": "medstmt-levothyroxine-001", "status": "active", "medicationCodeableConcept": {"text": "levothyroxine"}, "subject": {"reference": "urn:uuid:1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d"}},
+      "request": {"method": "POST", "url": "MedicationStatement"}
+    },
+    {
+      "fullUrl": "urn:uuid:8b9c0d1e-2f3a-4b5c-6d7e-8f9001122334",
+      "resource": {"resourceType": "AllergyIntolerance", "id": "allergy-fluoxetine-001", "code": {"text": "Fluoxetine"}, "patient": {"reference": "urn:uuid:1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d"}, "criticality": "high", "category": ["medication"]},
+      "request": {"method": "POST", "url": "AllergyIntolerance"}
+    }
+  ]
+}

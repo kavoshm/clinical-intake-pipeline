@@ -1,0 +1,31 @@
+URGENT CARE VISIT NOTE
+Date: 2024-03-22
+Provider: Dr. Jason Park, Emergency Medicine
+
+PATIENT: Michael Torres, 38M
+MRN: MRN-2024-00505
+DOB: 1985-12-07
+
+CHIEF COMPLAINT: Right wrist pain and swelling after fall from bicycle.
+
+HISTORY: 38-year-old male fell from bicycle onto outstretched right hand. Pain 7/10.
+
+PAST MEDICAL HISTORY: No significant history. No prior fractures.
+
+CURRENT MEDICATIONS: None regular. Took ibuprofen 400mg at home.
+
+ALLERGIES: No known drug allergies.
+
+VITAL SIGNS: BP 132/78  HR 88  SpO2 99%
+
+IMAGING: Non-displaced distal radius fracture confirmed on X-ray. Possible scaphoid fracture cannot be excluded.
+
+ASSESSMENT:
+1. Non-displaced distal radius fracture, right
+2. Possible scaphoid fracture -- cannot be excluded
+
+PLAN:
+- Sugar-tong splint
+- Ibuprofen 400mg PO q6h PRN
+- Acetaminophen 500mg PO q6h PRN
+- Orthopedic referral in 5-7 days

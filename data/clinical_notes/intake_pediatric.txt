@@ -1,0 +1,30 @@
+PEDIATRIC URGENT CARE VISIT
+Date: 2024-03-19
+Provider: Dr. Amanda Chen, Pediatrics
+
+PATIENT: Ethan Brooks, 3M (3 years old, male)
+MRN: MRN-2024-00503
+DOB: 2020-11-03
+
+CHIEF COMPLAINT: Fever for 3 days and new rash on trunk and extremities.
+
+PAST MEDICAL HISTORY:
+1. Mild intermittent asthma
+2. Eczema
+3. Recurrent otitis media
+
+CURRENT MEDICATIONS:
+1. Albuterol MDI 90mcg PRN
+2. Acetaminophen 160mg PO q6h PRN
+3. Hydrocortisone cream 1% BID
+
+ALLERGIES:
+- Amoxicillin: rash and hives (moderate)
+- Peanuts: throat swelling (severe)
+
+VITAL SIGNS: Temp 102.4F  HR 120  SpO2 97%  Weight 14kg
+
+ASSESSMENT:
+1. Fever with rash -- likely viral exanthem
+2. Asthma -- stable
+3. Eczema -- chronic

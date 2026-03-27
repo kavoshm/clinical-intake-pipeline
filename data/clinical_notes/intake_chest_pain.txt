@@ -1,0 +1,101 @@
+EMERGENCY DEPARTMENT INTAKE
+Date: 2024-03-20
+Location: City General Hospital, Emergency Department
+Provider: Dr. Elena Rodriguez, Emergency Medicine
+
+PATIENT: James Morrison, 58M
+MRN: MRN-2024-00501
+DOB: 1966-05-14
+Insurance: Blue Cross PPO
+
+CHIEF COMPLAINT:
+Chest pain radiating to left arm, onset 2 hours ago.
+
+HISTORY OF PRESENT ILLNESS:
+58-year-old male with history of type 2 diabetes mellitus, hypertension, and
+hyperlipidemia presenting with acute onset substernal chest pain radiating to
+the left arm. Pain started while climbing stairs at approximately 14:30, described
+as pressure-like, 8/10 severity. Associated with diaphoresis, mild shortness of
+breath, and nausea. Patient took one sublingual nitroglycerin tablet from a
+neighbor's prescription with partial relief (pain decreased to 5/10).
+
+Patient denies prior episodes of chest pain or known coronary artery disease.
+No prior cardiac catheterization or stress test. Father had myocardial infarction
+at age 55 and required CABG. Mother has hypertension and diabetes.
+
+Patient has been non-compliant with atorvastatin for the past 3 months due to
+reported muscle aches, though no CK level was checked.
+
+Denies recent illness, immobilization, or long travel. No calf pain or swelling.
+
+PAST MEDICAL HISTORY:
+1. Type 2 diabetes mellitus -- diagnosed 2015, last A1C 7.8% (3 months ago)
+2. Essential hypertension -- diagnosed 2010, generally well-controlled
+3. Hyperlipidemia -- diagnosed 2018, statin non-compliance as above
+4. GERD -- on omeprazole
+
+SURGICAL HISTORY:
+- Appendectomy (1995)
+- Right inguinal hernia repair (2012)
+
+CURRENT MEDICATIONS:
+1. Metformin 1000mg PO BID
+2. Lisinopril 20mg PO daily
+3. Atorvastatin 40mg PO at bedtime (patient reports not taking x 3 months)
+4. Aspirin 81mg PO daily
+5. Omeprazole 20mg PO daily
+6. Nitroglycerin 0.4mg SL PRN (newly prescribed in ED)
+
+ALLERGIES:
+- Penicillin: anaphylaxis (age 22, required epinephrine and hospitalization)
+  Patient carries EpiPen
+- Shellfish: mild hives (self-reported, no ED visits)
+
+SOCIAL HISTORY:
+- Former smoker: 20 pack-year history, quit 5 years ago
+- Alcohol: 2-3 beers on weekends
+- Occupation: Construction supervisor
+- Lives with wife, 2 adult children nearby
+
+VITAL SIGNS:
+BP: 168/95 (both arms)  HR: 102 regular  RR: 22  SpO2: 94% on RA
+Temp: 98.4F  Weight: 95kg  Height: 178cm  BMI: 30.0
+
+PHYSICAL EXAM:
+General: Alert, anxious-appearing male in mild distress, diaphoretic
+HEENT: Normal
+Neck: No JVD, no carotid bruits
+Cardiac: Tachycardic, regular rhythm, no murmurs/rubs/gallops
+Lungs: Clear to auscultation bilaterally
+Abdomen: Soft, non-tender
+Extremities: No edema, no calf tenderness, pulses 2+ throughout
+
+ECG: Sinus tachycardia at 102 bpm, ST depression in leads V4-V6,
+     no ST elevation. No prior ECG for comparison.
+
+LABS (preliminary):
+- Troponin I: 0.08 ng/mL (normal <0.04) -- ELEVATED
+- BMP: Na 140, K 4.2, Cr 1.0, Glucose 198
+- CBC: WBC 11.2, Hgb 14.8, Plt 245
+
+ASSESSMENT:
+1. Acute chest pain with elevated troponin and ST changes -- NSTEMI until
+   proven otherwise. Rule out acute coronary syndrome.
+2. Type 2 diabetes mellitus -- suboptimally controlled, glucose elevated
+3. Essential hypertension -- acutely elevated in setting of pain/stress
+4. Hyperlipidemia -- statin non-compliance is a significant risk factor
+5. Cardiovascular risk factors: diabetes, HTN, HLD, former smoker,
+   family history, obesity
+
+PLAN:
+- Admit to cardiac telemetry
+- Serial troponins q3h x3
+- Heparin drip per ACS protocol
+- Continue aspirin 325mg (loading dose given)
+- Cardiology consult for likely cardiac catheterization
+- NPO after midnight for possible cath lab
+- Continue metformin and lisinopril
+- Restart atorvastatin -- discussed importance with patient
+- Blood glucose monitoring q6h
+- Pain management with morphine PRN
+- Repeat ECG in 6 hours

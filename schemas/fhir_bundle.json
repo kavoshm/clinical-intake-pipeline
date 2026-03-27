@@ -1,0 +1,23 @@
+{
+  "resourceType": "StructureDefinition",
+  "id": "Bundle",
+  "url": "http://hl7.org/fhir/StructureDefinition/Bundle",
+  "name": "Bundle",
+  "status": "active",
+  "description": "FHIR R4 Bundle resource schema (simplified for pipeline validation)",
+  "fhirVersion": "4.0.1",
+  "kind": "resource",
+  "type": "Bundle",
+  "required_fields": ["resourceType", "type"],
+  "schema": {
+    "type": "object",
+    "properties": {
+      "resourceType": {"type": "string", "const": "Bundle"},
+      "id": {"type": "string"},
+      "type": {"type": "string", "enum": ["document", "message", "transaction", "transaction-response", "batch", "batch-response", "history", "searchset", "collection"]},
+      "timestamp": {"type": "string", "format": "date-time"},
+      "entry": {"type": "array"}
+    },
+    "required": ["resourceType", "type"]
+  }
+}

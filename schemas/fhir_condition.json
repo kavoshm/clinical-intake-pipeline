@@ -1,0 +1,27 @@
+{
+  "resourceType": "StructureDefinition",
+  "id": "Condition",
+  "url": "http://hl7.org/fhir/StructureDefinition/Condition",
+  "name": "Condition",
+  "status": "active",
+  "description": "FHIR R4 Condition resource schema (simplified for pipeline validation)",
+  "fhirVersion": "4.0.1",
+  "kind": "resource",
+  "type": "Condition",
+  "required_fields": ["resourceType", "subject"],
+  "schema": {
+    "type": "object",
+    "properties": {
+      "resourceType": {"type": "string", "const": "Condition"},
+      "id": {"type": "string"},
+      "clinicalStatus": {"type": "object"},
+      "verificationStatus": {"type": "object"},
+      "code": {"type": "object"},
+      "subject": {"type": "object", "required": ["reference"]},
+      "onsetDateTime": {"type": "string"},
+      "onsetString": {"type": "string"},
+      "note": {"type": "array"}
+    },
+    "required": ["resourceType", "subject"]
+  }
+}

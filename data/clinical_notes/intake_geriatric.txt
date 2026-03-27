@@ -1,0 +1,41 @@
+INTERNAL MEDICINE OFFICE VISIT
+Date: 2024-03-21
+Provider: Dr. Richard Patel, Geriatric Medicine
+
+PATIENT: Dorothy Williams, 84F
+MRN: MRN-2024-00504
+DOB: 1940-03-18
+
+CHIEF COMPLAINT: Increasing confusion and two falls in the past month.
+
+PAST MEDICAL HISTORY:
+1. Type 2 diabetes mellitus -- diagnosed 2005
+2. Congestive heart failure (HFrEF, EF 35%)
+3. Atrial fibrillation -- on warfarin
+4. Chronic kidney disease, stage 3
+5. Essential hypertension
+6. Hyperlipidemia
+7. Osteoarthritis, bilateral knees
+
+CURRENT MEDICATIONS (9 medications):
+1. Metformin 500mg PO BID
+2. Lisinopril 10mg PO daily
+3. Carvedilol 6.25mg PO BID
+4. Furosemide 20mg PO daily
+5. Warfarin 3mg PO daily
+6. Atorvastatin 20mg PO at bedtime
+7. Aspirin 81mg PO daily
+8. Acetaminophen 500mg PO TID
+9. Omeprazole 20mg PO daily
+
+ALLERGIES:
+- Sulfa drugs: rash (moderate)
+- NSAIDs: GI bleeding (severe)
+
+VITAL SIGNS: BP 138/82 sitting, 118/70 standing  HR 72 irregular  SpO2 95%
+
+ASSESSMENT:
+1. Cognitive decline -- MMSE dropped 4 points
+2. Recurrent falls -- multifactorial
+3. Orthostatic hypotension
+4. Polypharmacy (9 medications)

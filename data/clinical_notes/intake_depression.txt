@@ -1,0 +1,59 @@
+PSYCHIATRIC INTAKE EVALUATION
+Date: 2024-03-18
+Location: Clearwater Behavioral Health Center
+Provider: Dr. Michelle Okafor, Psychiatry
+
+PATIENT: Sarah Kim, 32F
+MRN: MRN-2024-00502
+DOB: 1991-08-22
+
+CHIEF COMPLAINT:
+"I can't stop crying and I've lost interest in everything. It's been getting
+worse for about six weeks."
+
+HISTORY OF PRESENT ILLNESS:
+32-year-old female self-referred to psychiatric intake clinic reporting worsening
+depressive symptoms over the past 6 weeks. She describes persistent low mood,
+daily crying episodes, marked anhedonia, difficulty concentrating at work, and
+hypersomnia. Reports a 10-pound weight gain over the past month.
+
+Patient has a history of a prior depressive episode in 2019, treated with
+fluoxetine but discontinued due to serotonin syndrome-like symptoms when
+tramadol was added. Switched to sertraline 50mg which was effective.
+
+Sertraline increased to 100mg 3 months ago but current episode has worsened.
+
+Endorses passive suicidal ideation but denies active plan or intent.
+
+PSYCHIATRIC HISTORY:
+- Major depressive episode (2019)
+- Generalized anxiety disorder -- diagnosed 2019
+
+PAST MEDICAL HISTORY:
+1. Hypothyroidism -- diagnosed 2020, on levothyroxine
+2. Migraine headaches
+
+CURRENT MEDICATIONS:
+1. Sertraline 100mg PO daily
+2. Trazodone 50mg PO at bedtime
+3. Levothyroxine 75mcg PO daily
+
+ALLERGIES:
+- Fluoxetine: serotonin syndrome symptoms (severe)
+
+PHQ-9 Score: 22 (severe depression)
+GAD-7 Score: 14 (moderate anxiety)
+
+ASSESSMENT:
+1. Major depressive disorder, recurrent episode, moderate to severe
+2. Generalized anxiety disorder
+3. Insomnia
+4. Hypothyroidism -- stable
+
+PLAN:
+- Increase sertraline to 150mg
+- Continue trazodone 50mg
+- Recheck TSH
+- Refer to CBT
+- Safety plan reviewed
+- Follow up in 2 weeks

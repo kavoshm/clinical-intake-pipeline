@@ -1,0 +1,24 @@
+{
+  "resourceType": "StructureDefinition",
+  "id": "Patient",
+  "url": "http://hl7.org/fhir/StructureDefinition/Patient",
+  "name": "Patient",
+  "status": "active",
+  "description": "FHIR R4 Patient resource schema (simplified for pipeline validation)",
+  "fhirVersion": "4.0.1",
+  "kind": "resource",
+  "type": "Patient",
+  "required_fields": ["resourceType"],
+  "schema": {
+    "type": "object",
+    "properties": {
+      "resourceType": {"type": "string", "const": "Patient"},
+      "id": {"type": "string"},
+      "identifier": {"type": "array"},
+      "name": {"type": "array"},
+      "gender": {"type": "string", "enum": ["male", "female", "other", "unknown"]},
+      "birthDate": {"type": "string", "format": "date"}
+    },
+    "required": ["resourceType"]
+  }
+}
